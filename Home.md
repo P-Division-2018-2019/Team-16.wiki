@@ -2,3 +2,10 @@
  ref:google
 # Welcome to the github
 ![](https://img.etimg.com/thumb/msid-61850450,width-643,imgsize-141724,resizemode-4/the-robots-are-coming-about-800-million-workers-worldwide-may-lose-their-jobs-to-automation-by-2030.jpg) ref:google
+
+|Roll No|Name of student|Group|
+|-------|---------------|-----|
+|1627|gauri |16|
+|1629|kartikey|16|
+|1635|abdul qayum nishad mujawar|16|
+|1673|ibza|16|
