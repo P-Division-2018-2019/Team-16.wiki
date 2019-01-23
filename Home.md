@@ -1,0 +1,4 @@
+![](https://ichef.bbci.co.uk/news/660/cpsprodpb/1999/production/_92935560_robot976.jpg)
+ ref:google
+# Welcome to the github
+![](https://img.etimg.com/thumb/msid-61850450,width-643,imgsize-141724,resizemode-4/the-robots-are-coming-about-800-million-workers-worldwide-may-lose-their-jobs-to-automation-by-2030.jpg) ref:google
