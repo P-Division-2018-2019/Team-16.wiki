@@ -15,7 +15,14 @@
 ## Objectives
 
 1.	Capable of bending wire .
-2.	It should be able to cut the wire.
-3.	It should have notification feature.
-4.	Should be designed in 2 dimension.
-5.	The cost should be effectively.
+2.	It should have notification feature.
+3.	Should be designed in 2 dimension.
+4.	The cost should be effectively.
+Pair wise comparison chart      
+
+	|Easy to use|	Notification	|Cost efficient	|Less time consumption 	|Ranking|
+        |:----------------|:------------|:---------------|:------------------------|:---------------|
+|Easy to use| 	***|	1|	1|	1	1|
+|Notification |	0	|***	0|	1|	4|
+|Cost efficient|	0|	1|	***|	1|	2|
+|Less time consumption |	0|	1|	0|	***|	3|
