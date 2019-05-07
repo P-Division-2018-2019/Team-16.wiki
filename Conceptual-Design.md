@@ -7,4 +7,6 @@
 # Black Box 
 ![Screenshot (19)](https://user-images.githubusercontent.com/46957076/57287088-61efe480-70d4-11e9-9d8e-a54f385ec454.png) 
 # Functional Tree
+![Screenshot (22)](https://user-images.githubusercontent.com/46957076/57287777-decf8e00-70d5-11e9-8e93-9b172c1851cf.png)
+
 # Glass Box Representation         
