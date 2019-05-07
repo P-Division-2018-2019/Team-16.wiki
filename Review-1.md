@@ -50,5 +50,25 @@ Bar bending bot which must be safe to use, utilizes less time, automatic, less c
 5.	It must be capable of bending 10 wire in 5 minutes.
 6.	Should bend angle less than 120 degree.
 
+### Problem definition V1.2	
+
+The cost of the machine should be less than 5000 rupees. It should bend in specific 2D design.it must be capable of bending the wire of length 5 feet and width 6mm.it must also bend 10 wires in 5 minutes and it must bend in angle less than 120.
+
+### Functions:
+
+1.	Bending the wire.
+2.	It should be able to straighten the wire.
+
+3.	It should bend the wire in square (side=6cm), rectangle (length=6cm, breadth=4cm) and star (side=3cm) shape.
+4.	It should work by sensing the wire.
+5.	Notification feature.
+6.	The wire must be fed manually. 
+
+### Problem definition V1.3
+
+  Bar bending bot which must be safe to use, utilizes less time, automatic, less cost and easy to use.The cost of the machine should be less than 5000 rupees. It should bend in specific 2D design. It should bend the wire in square shape. It must be capable of bending the wire of length 5 feet and width 6mm.it must also bend 10 wires in 5 minutes and it must bend in angle less than 120.The wire is feed manually. It should be able to straighten the wire and work by sensing the wire. And notify after completing the work.
+
+
+
 
 
