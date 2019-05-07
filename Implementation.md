@@ -1,2 +1,9 @@
 ## Sprint 1
 ![Screenshot (9)](https://user-images.githubusercontent.com/46956709/57320863-c7cc7400-70b4-11e9-9256-106726bd3758.png)
+
+## Bill of Materials
+|Sl.no|Part name|Material with which part is made|Description|Quantity required|
+|:-------|:----------------|:------------------------------------------|:-------------|:-----------------|:------------|
+|1|Foam sheet|polyurethane|30cm*15cm|2|
+|2|Bolts|metal|4*M4|100mm|10|
+|3|nuts|metal|12*M4|10|
