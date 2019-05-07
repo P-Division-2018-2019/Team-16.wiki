@@ -15,7 +15,6 @@
 # Conceptual Designs
 ## Design 1
 
-![IMG-20190503-WA0020](https://user-images.githubusercontent.com/46957076/57289792-ad58c180-70d9-11e9-81f2-61630c286eb8.jpg)
 
 ## Design 2
 
