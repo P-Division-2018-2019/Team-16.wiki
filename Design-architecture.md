@@ -1,3 +1,6 @@
+## Clustering of sub-system
+![Screenshot (30)](https://user-images.githubusercontent.com/46957076/57294530-928c4a00-70e5-11e9-961b-ed1025aef3be.png)
+
 ## Sub-systems:
 
 INPUT	Sensing the wire                  Input from the user for shape
