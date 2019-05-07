@@ -9,4 +9,7 @@ Bar Bending Machine machine effectively increases the production capacity of you
 This is widely used machine in the  construction site JAYMAC Bar Bending Machines boast of a rigid design which helps maintain the performance of the machine year after year. Oil bathed gearboxes with hardened forged alloy gears provide maximum strength and innovative features such as push button bending give operator comfort
 
 
-|roll||name|
+***
+Need statement:Bar Bending machine
+Designers: Abdul Qayum,Kartikey,Ibza,Gouri.
+Clients: miss. Ashwin Sir.
