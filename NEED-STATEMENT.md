@@ -1,0 +1,2 @@
+# BAR BENDING
+### Bending steel bars for civil construction work is very tedious and time consuming work.There is a need for a machine which can automate the process.(For the sake of convenience assume some stiff wire instead of steels).
