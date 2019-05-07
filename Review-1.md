@@ -38,3 +38,17 @@ Pair wise comparison chart
 |Less cost|4|
 |Easy to use|5|
 
+### Problem definition V1.1
+
+Bar bending bot which must be safe to use, utilizes less time, automatic, less cost  and easy to use.
+
+### Constraints:
+1.	Cost of the machine should be less than 5000 rupees.
+2.	Should bend in square, rectangle .
+3.	It should bend wire of diameter 1 to 6mm.
+4.	It should bend the wire of length of max 5 feet. 
+5.	It must be capable of bending 10 wire in 5 minutes.
+6.	Should bend angle less than 120 degree.
+
+
+
