@@ -7,3 +7,5 @@
 |1|platform|plywood|30cm*15cm|2|
 |2|Bolts|metal|4*M4 100mm|10|
 |3|nuts|metal|12*M4|10|
+## Sprint 2
+![Screenshot (34)](https://user-images.githubusercontent.com/46957076/57323958-75c33700-7124-11e9-94f4-5e71c546c4ec.png)
