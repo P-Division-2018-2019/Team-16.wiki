@@ -12,3 +12,10 @@
 8.	Do you want to run machine on battery or ac power supply?
 9.	Do you want automatically sense the wire or you need a on button?
 10.     How much time you need to bend he wire? 
+## Objectives
+
+1.	Capable of bending wire .
+2.	It should be able to cut the wire.
+3.	It should have notification feature.
+4.	Should be designed in 2 dimension.
+5.	The cost should be effectively.
