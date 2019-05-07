@@ -28,7 +28,7 @@ Pair wise comparison chart
 |Cost efficient|0|1|***|1|2|
 |Less time consumption|0|1|0|***|3|
 
-##Ranking
+## Ranking
 
 |Objective|Ranking|
 |:--------------------|:----------|
