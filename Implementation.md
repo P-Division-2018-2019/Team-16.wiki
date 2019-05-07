@@ -10,3 +10,11 @@
 
 ## Sprint 2 
 ![Screenshot (34)](https://user-images.githubusercontent.com/46957076/57323958-75c33700-7124-11e9-94f4-5e71c546c4ec.png)
+![Screenshot (11)](https://user-images.githubusercontent.com/46956709/57324849-973d0800-70bd-11e9-8f5c-6fcd29e3ffbf.png)
+
+|Sl.no|Part name|Material with which part is made|Description|Quantity required|
+|:-------|:----------------|:------------------------------------------|:-------------|:-----------------|
+|1|Rollers|wood|2.5 cm|2|
+|2|Dc geared moter|**|60 rpm|1|
+
+
