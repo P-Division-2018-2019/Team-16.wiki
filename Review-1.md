@@ -22,7 +22,7 @@ Pair wise comparison chart
 
 	|Easy to use|	Notification	|Cost efficient	|Less time consumption 	|Ranking|
         |:----------------|:------------|:---------------|:------------------------|:---------------|
-|Easy to use| 	***|	1|	1|	1	1|
+|Easy to use| 	***|	1|	1|	1|	1|
 |Notification |	0	|***	0|	1|	4|
 |Cost efficient|	0|	1|	***|	1|	2|
 |Less time consumption |	0|	1|	0|	***|	3|
