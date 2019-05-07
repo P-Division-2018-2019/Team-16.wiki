@@ -22,7 +22,7 @@ Justification: When the wire is fed the sensor sense and there is a data interac
 
 
 
-FOR SUBSYSTEM 2
+## FOR SUBSYSTEM 2
 |Subsystem 1|Subsystem 3|
 |:------------------|:----------|
 |ENERGY INTERACTION|NO|NO| 
@@ -34,7 +34,7 @@ Justification: Because there is material transfer that is wire between system 1 
             There is a material interaction that is wire and as soon as the work is done there is a data transfer for notification and the storage box is connected with screws.
 
 
-FOR SUBSYSTEM 3
+## FOR SUBSYSTEM 3
 |Subsystem 1|Subsystem 2|
 |:-------------------|:--------------|
 |ENERGY INTERACTION|NO|NO|
