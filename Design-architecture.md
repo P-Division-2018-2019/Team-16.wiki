@@ -24,7 +24,7 @@ Justification: When the wire is fed the sensor sense and there is a data interac
 
 FOR SUBSYSTEM 2
 |Subsystem 1|Subsystem 3|
-|:------------------|:----------|:----------|
+|:------------------|:----------|
 |ENERGY INTERACTION|NO|NO| 
 |DATA INTERACTION|YES|YES|
 |MATERIAL INTERACTION|YES|YES|
