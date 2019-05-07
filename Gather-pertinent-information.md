@@ -10,6 +10,6 @@ This is widely used machine in the  construction site JAYMAC Bar Bending Machine
 
 
 ***
-###Need statement:Bar Bending machine
-###Designers: Abdul Qayum,Kartikey,Ibza,Gouri.
-###Clients: miss. Ashwin Sir.
+### Need statement:Bar Bending machine
+### Designers: Abdul Qayum,Kartikey,Ibza,Gouri.
+### Clients: miss. Ashwin Sir.
