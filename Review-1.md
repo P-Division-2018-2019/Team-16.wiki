@@ -27,7 +27,8 @@ Pair wise comparison chart
 |Notification|0|***|0|1|4|
 |Cost efficient|0|1|***|1|2|
 |Less time consumption|0|1|0|***|3|
-Ranking
+
+##Ranking
 
 |Objective|Ranking|
 |:--------------------|:----------|
