@@ -5,4 +5,4 @@ Bar Bending Machine machine effectively increases the production capacity of you
 
 # The machines in the market
 ## JAYMAC
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2F3.imimg.com%2Fdata3%2FBU%2FFI%2FMY-3846082%2F500-500x500.jpg&imgrefurl=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fbar-bending-machine-9173815333.html&docid=_dhHi21p_KsqkM&tbnid=U0YHOQOgu9btCM%3A&vet=10ahUKEwjrp-TC-4jiAhVek3AKHapnDbUQMwhIKA0wDQ..i&w=500&h=500&itg=1&bih=657&biw=1366&q=jaymac%20bar%20bending%20machine&ved=0ahUKEwjrp-TC-4jiAhVek3AKHapnDbUQMwhIKA0wDQ&iact=mrc&uact=8)
+![jaymac](https://user-images.githubusercontent.com/46956709/57285109-5914f980-7067-11e9-9a0b-24ffbf0bb235.jpg)
