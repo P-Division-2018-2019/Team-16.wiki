@@ -1,0 +1,8 @@
+# Bar Bending Machine 
+Bar Bending Machine is a semi automatic, durable fast and cost effective machine, used for bending reinforcement bars and various forms of round bars. We are branded for our excellent quality of raw materials used in the manufacturing process of Rebar Bending Machines as well as outstanding after sales service for the aforementioned product.
+
+Bar Bending Machine machine effectively increases the production capacity of your steel yard, minimizing the use of manual labor. TMT bending machine, also known as, Bar Bending Machine are boisterously designed for life long operation making them uncomplicated to use and extremely user friendly. Our Rebar Bending Machines are sternly designed to reduce the role of manpower as well as maintain low cost of production for our clients. Rebar benders are manufactured in large batches, under tight quality controlled environment and are thoroughly tested before shipping them across the globe. 
+
+# The machines in the market
+## JAYMAC
+https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.ipfonline.com%2Fuploads%2Fproduct_71025_500.jpg&imgrefurl=https%3A%2F%2Fwww.ipfonline.com%2Fproducts%2Findex%2Fbar_bending_machine_bar_shearing_machine_1&docid=mLSTHiQbJ9sJaM&tbnid=fxvD4HLDZgipMM%3A&vet=10ahUKEwjrp-TC-4jiAhVek3AKHapnDbUQMwhOKBMwEw..i&w=500&h=500&bih=657&biw=1366&q=jaymac%20bar%20bending%20machine&ved=0ahUKEwjrp-TC-4jiAhVek3AKHapnDbUQMwhOKBMwEw&iact=mrc&uact=8
