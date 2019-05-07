@@ -5,5 +5,5 @@
 |Sl.no|Part name|Material with which part is made|Description|Quantity required|
 |:-------|:----------------|:------------------------------------------|:-------------|:-----------------|:------------|
 |1|Foam sheet|polyurethane|30cm*15cm|2|
-|2|Bolts|metal|4*M4|100mm|10|
+|2|Bolts|metal|4*M4 100mm|10|
 |3|nuts|metal|12*M4|10|
