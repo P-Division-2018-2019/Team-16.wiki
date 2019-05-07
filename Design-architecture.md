@@ -9,7 +9,8 @@ OUTPUT Dispense the wire                Notify the user
 
 
 ## FOR SUBSYSTEM 1
-	|Subsystem 2|Subsystem 3|
+|Subsystem 2|Subsystem 3|
+|:-------------------|:--------------------|
 |ENERGY INTERACTION|NO|NO|
 |DATA INTERACTION|YES|NO|
 |MATERIAL INTERACTION|YES|YES|
