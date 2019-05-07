@@ -64,7 +64,7 @@ The cost of the machine should be less than 5000 rupees. It should bend in speci
 
 ### Problem definition V1.3
 
-  Bar bending bot which must be *safe to use*, *utilizes less time*,* automatic*,* less cost* and *easy to use*.The cost of the machine should be *less than 5000 rupees*. It should bend in specific 2D design. It should bend the wire in square shape. It must be capable of bending the wire of length 5 feet and width 3mm.it must also bend *10 wires in 5 minutes* and it must bend in angle less than 120.The wire is feed manually. It should be able to straighten the wire . And *notify* after completing the work.
+  Bar bending bot which must be **safe to use**, **utilizes less time**,**automatic**,**less cost** and **easy to use**.The cost of the machine should be *less than 5000 rupees*. It should bend in specific 2D design. It should bend the wire in square shape. It must be capable of bending the wire of length 5 feet and width 3mm.it must also bend *10 wires in 5 minutes* and it must bend in angle less than 120.The wire is feed manually. It should be able to straighten the wire . And **notify** after completing the work.
 
 
 
